@@ -1,0 +1,22 @@
+[project]
+name = "djangofhirest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.0.3",
+    "djangorestframework>=3.16.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.4",
+]
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+length-sort = true
+length-sort-straight = true
+force-single-line = true
+lines-after-imports = 1
+relative-imports-order = "closest-to-furthest"
